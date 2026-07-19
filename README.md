@@ -8,7 +8,7 @@ Se quiser entrar em contato comigo, fique a vontade para enviar um e-mail ou uma
 
 ## English
 
-Hi!
+Hello!
 
 Feel free to explore the projects I'm currently working on and also some of the forks I've made of other projects.
 
